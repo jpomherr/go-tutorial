@@ -36,7 +36,7 @@ func (e *ConversionError) Unwrap() error {
 }
 
 func ParseUnit(s string) (Unit, error) {
-	switch strings.ToUpper(strings.Trim(s, " ")) {
+	switch strings.ToUpper(strings.TrimSpace(s)) {
 	case string(Celsius):
 		return Celsius, nil
 	case string(Fahrenheit):
